@@ -1231,6 +1231,19 @@ ressources:
     statut: actif
     verifie_le: 2026-11-02
 
+  indemnite-2027:
+    nom: "Indemnité 2027 — Simulateur licenciement et rupture conventionnelle"
+    url: "https://indemnite2027.com/"
+    categorie: calculateurs
+    sous_categorie: null
+    description: "Simulateur gratuit (local navigateur) d'indemnité de licenciement et rupture conventionnelle : Code du travail, CSG/CRDS 9,7 %, quotient IR et plafond 1 PASS PLF 2027."
+    etiquettes: [gratuit, open-source]
+    licence: "MIT"
+    type: outil
+    depot_github: "yingjieapple2026-tech/fr-plf2027-indemnite-formulas"
+    statut: actif
+    verifie_le: 2026-12-25
+
   justice-pension-alimentaire:
     nom: "Simulateur de pension alimentaire (justice.fr)"
     url: "https://www.justice.fr/fiche/simulateur-calcul-pension-alimentaire"
